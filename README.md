@@ -1,68 +1,71 @@
-<!-- のほほん、今日も GitHub に現れた大学牲です ✧ -->
+<img src="assets/header.svg" width="100%" alt="Krier — 把脑洞做成能用的小东西" />
 
-<img src="assets/banner.png" width="100%" alt="深夜的宿舍：写代码、看漫画、吃泡面"/>
+# こんにちは，我是 Krier ✧
 
-<table><tr><td>
-<img src="assets/avatar.png" width="180" alt="avatar"/>
-</td><td>
+**二次元大学生 · AI 创作工具折腾中 · 浏览器小玩具爱好者**
 
-### ✧ こんにちは、这里是 **houssetkrier-collab** ✧
+喜欢把脑洞做成能用的小东西：从 AI 绘图、视频工作台，到浏览器里打开就能玩的实验。
+这里放着我的个人项目，也记录对开源项目的扩展与折腾。
 
-**二次元大学生** · CS 在读 · DDL 战士 · 补番欠债人
+[最近在做](#最近在做) · [浏览器小作品](#浏览器小作品) · [工具箱](#工具箱) · [次元角落](#次元角落)
 
-> 「这行代码先跑通了再说——啊，新番更新了，那明天再说。」
+## 最近在做
 
-**关于我：**
-- 🎓 主修计算机，副修赶 DDL，选修睡到自然醒
-- 📺 追番表常年欠更，谷子（グッズ）预算永远超支
-- 💻 喜欢写零依赖的小东西——浏览器打开就能玩的那种
-- 🎮 页游・音游・像素游戏都碰，菜但爱玩
-- 🌸 春天想去看樱花（拍照 pose 已经想好了）
+### 🎬 [Narra Image](https://github.com/houssetkrier-collab/narra-image)
 
-</td></tr></table>
+基于 [0401lucky/narra-image](https://github.com/0401lucky/narra-image) 的衍生版本，加入 H3 视频工作台、自带密钥的 AI 提示词助手，以及 R2 异步流式转存。
 
-## 🛠 技术点数
+`TypeScript` `Next.js` `PostgreSQL` `Cloudflare R2`
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+### 🎭 [RP-Hub · H3 Worker](https://github.com/houssetkrier-collab/rph-h3-worker)
 
-## 🎒 作品背包
+为 [RP-Hub](https://github.com/STA1N156/RP-Hub) 增加 Cloudflare Worker 代理、视频工作台和分镜辅助，把聊天片段接进视频创作流程。另有基于 [cy-2-u/rp](https://github.com/cy-2-u/rp) 的 [RP 整合分支](https://github.com/houssetkrier-collab/rp)。
 
-| 项目 | 说明 |
-| --- | --- |
-| 🌙 [anime-planner](https://github.com/houssetkrier-collab/anime-planner) | 追番手帐：本地优先的追番管理单文件应用（放送日历 · 观看热力图 · 评分统计，[在线试玩](https://houssetkrier-collab.github.io/anime-planner/)） |
-| 🎏 [dual-pendulum-lab](https://github.com/houssetkrier-collab/dual-pendulum-lab) | 双摆混沌沙盒：RK4 积分 + 微扰对照，直观演示蝴蝶效应 |
-| 🏃 [gravity-flip-dash](https://github.com/houssetkrier-collab/gravity-flip-dash) | 一键翻转重力的霓虹跑酷小游戏（纯前端 · 零素材） |
-| 🖌 [pixelforge](https://github.com/houssetkrier-collab/pixelforge) | 浏览器本地像素画转换器：Median-Cut + 抖动，图片永不上传 |
-| 🎨 [nai-studio](https://github.com/houssetkrier-collab/nai-studio) | Nai Studio · NAI 兼容站通用绘图台（多账号中转 + 持久画廊 + 提示词工作台） |
+`TypeScript` `Cloudflare Workers` `R2`
+
+### 🎨 [星彩绘图台 · Star Canvas](https://github.com/houssetkrier-collab/star-canvas)
+
+多账号 NAI 云端绘图工具：提示词工作台、画师词库与持久画廊，也支持浏览器本地使用。
+
+`JavaScript` `Cloudflare Workers` `D1` `R2`
+
+### 📝 [DSH Notebook](https://github.com/houssetkrier-collab/dsh-notebook)
+
+零依赖的 DSH 笔记插件，把本地 Markdown 笔记变成模型可调用的 5 个工具和一个 `/note` 命令，让笔记跨会话留存。
+
+`JavaScript` `Node.js` `Markdown`
+
+## 浏览器小作品
+
+偏爱轻量、直接、打开就能用的东西。这里还有几件小玩具：
+
+- **🌙 [追番手帐](https://github.com/houssetkrier-collab/anime-planner)** — 放送日历、观看热力图和评分统计，本地优先。 [在线体验 ↗](https://houssetkrier-collab.github.io/anime-planner/)
+- **🖌 [PixelForge](https://github.com/houssetkrier-collab/pixelforge)** — 图片转像素画，浏览器本地处理，图片不上传。
+- **🎏 [双摆混沌沙盒](https://github.com/houssetkrier-collab/dual-pendulum-lab)** — 用 RK4 积分与微扰对照，看蝴蝶效应怎样发生。
+- **🏃 [Gravity Flip Dash](https://github.com/houssetkrier-collab/gravity-flip-dash)** — 一键翻转重力的霓虹跑酷小游戏。
+
+## 工具箱
+
+**写界面**　JavaScript / TypeScript · HTML / CSS · Next.js<br />
+**接服务**　Node.js · Python · PostgreSQL<br />
+**放上云**　Cloudflare Workers · D1 · R2
+
+## 次元角落
+
+写代码之外，也追番、玩游戏、喜欢像素风。比起宏大的计划，更想先把眼前的小点子做出来。
 
 <details>
-<summary>📺 <b>本周状态栏</b>（点开有惊喜）</summary>
+<summary>🌸 打开我的深夜小窝</summary>
 
-| 状态 | 进度 |
-| --- | --- |
-| 📺 番剧 | 追更 ×3，补番 ×12（欠的） |
-| 💻 代码 | side project ×∞，写完 ×0 |
-| 🎮 游戏 | 「就一把」× 12 把 |
-| 📚 学业 | DDL 是第一生产力 |
+<br />
+<img src="assets/banner.png" width="100%" alt="深夜的二次元小窝：写代码、看漫画、吃泡面" />
+
+> 「先把这行代码跑通，再去看下一集。」
 
 </details>
 
-## 📊 战绩面板
-
-<img src="https://github-readme-stats.vercel.app/api?username=houssetkrier-collab&show_icons=true&theme=radical&hide_border=true&count_private=true" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=houssetkrier-collab&layout=compact&theme=radical&hide_border=true" height="160"/>
-
 ---
 
-<p align="center">
-<img src="https://img.shields.io/badge/状态-赶%20DDL%20中-ff69b4?style=flat-square"/>
-<img src="https://img.shields.io/badge/位置-宿舍%20502-9cf?style=flat-square"/>
-<img src="https://img.shields.io/badge/今日-也在好好活着-brightgreen?style=flat-square"/>
-</p>
+有问题或新点子，欢迎到对应项目的 **Issues** 聊聊。
 
 <p align="center">✧ 谢谢来访，记得吃三餐，番和代码都不会跑 ✧</p>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title desc">
+  <title id="title">Krier · Code, create, repeat</title>
+  <desc id="desc">深色夜空、青色轨道与樱花色星光。把脑洞做成能用的小东西。</desc>
+  <rect width="960" height="200" rx="12" fill="#142733"/>
+  <path d="M0 180H960" stroke="#29404c"/>
+  <path d="M0 180H192" stroke="#71d4d0" stroke-width="3"/>
+  <path d="M192 180H248" stroke="#f0aac1" stroke-width="3"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="40" y="43" fill="#91aab6" font-size="12" letter-spacing="3">PERSONAL WORKSPACE / KRIER</text>
+    <text x="37" y="112" fill="#f5f4ed" font-size="64" font-weight="700" letter-spacing="4">CODE. CREATE.</text>
+    <text x="40" y="151" fill="#71d4d0" font-size="16" letter-spacing="5">SMALL IDEAS, REAL TOOLS.</text>
+  </g>
+  <g transform="translate(802 97)" fill="none">
+    <ellipse rx="99" ry="38" transform="rotate(-28)" stroke="#36545f" stroke-width="1.5"/>
+    <circle r="48" stroke="#71d4d0" stroke-width="2"/>
+    <path d="m-16-15-16 15 16 15m32-30 16 15-16 15m-12-39-8 48" stroke="#f5f4ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="80" cy="-25" r="6" fill="#f0aac1"/>
+    <circle cx="-76" cy="36" r="4" fill="#71d4d0"/>
+  </g>
+  <path d="m897 29 2.5 6.5L906 38l-6.5 2.5L897 47l-2.5-6.5L888 38l6.5-2.5Z" fill="#edce86"/>
+  <circle cx="695" cy="37" r="2" fill="#f0aac1"/>
+  <circle cx="904" cy="151" r="2" fill="#91aab6"/>
+</svg>
