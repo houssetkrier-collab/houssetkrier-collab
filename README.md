@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Krier — 把脑洞做成能用的小东西" />
+<img src="assets/banner-v2.jpg" width="100%" alt="Krier 的深夜工作室：樱花窗景、暖灯与青蓝耳机" />
 
 # 你好，我是 Krier ✧
 
